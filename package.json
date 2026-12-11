@@ -1,0 +1,1 @@
+{"description":"The Funniest One-Line Thing Your Laptop Said Before Dying — a deterministic Node program writing one dying-laptop line to /output/entry.txt","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"makefun-laptop-dying-line","scripts":{"self-check":"node main.ts --self-check","start":"node main.ts"},"type":"module","version":"1.0.0"}
